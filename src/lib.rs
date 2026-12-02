@@ -19,5 +19,13 @@ mod tests {
         assert_eq!(day02_part1, 30);
         let day02_part1 = aoc2026::day02::part01("./test_puzzle_input/day02_3.txt");
         assert_eq!(day02_part1, 35);
+        let day02_part2 = aoc2026::day02::part02("./test_puzzle_input/day02_4.txt");
+        assert_eq!(day02_part2, 32);
+        let day02_part2 = aoc2026::day02::part02("./test_puzzle_input/day02_5.txt");
+        assert_eq!(day02_part2, 33);
+        let day02_part2 = aoc2026::day02::part02("./test_puzzle_input/day02_6.txt");
+        assert_eq!(day02_part2, 55);
+        let day02_part2 = aoc2026::day02::part02("./test_puzzle_input/day02_7.txt");
+        assert_eq!(day02_part2, 103);
     }
 }
